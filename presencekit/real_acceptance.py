@@ -23,6 +23,7 @@ PACKAGES = (
     "fastapi",
     "uvicorn",
     "opencv-python-headless",
+    "opencv-contrib-python-headless",
     "numpy",
     "psutil",
     "ai-edge-litert",

@@ -41,7 +41,7 @@ weights and third-party packages are **not** covered by that license; their term
 | uvicorn[standard] (uvloop, httptools, watchfiles, websockets, python-dotenv, PyYAML) | BSD-3-Clause (uvloop MIT/Apache-2.0; httptools, watchfiles, PyYAML MIT; websockets, python-dotenv BSD-3) | ✅ | |
 | pydantic / pydantic-core | MIT | ✅ | |
 | numpy | BSD-3-Clause (with 0BSD, MIT, Zlib, CC0 parts) | ✅ | |
-| opencv-python-headless | Apache-2.0 | ⚠️ yes, with notices | The wheel bundles FFmpeg (LGPL-2.1), OpenBLAS, libvpx, libaom, OpenSSL and others (`LICENSE-3RD-PARTY.txt`). Dynamically linked LGPL is usually fine, but ship the licenses and allow replacement. |
+| opencv-contrib-python-headless (OpenCV 5) / opencv-python-headless (OpenCV 4) | Apache-2.0 | ⚠️ yes, with notices | See `LICENSE-3RD-PARTY.txt` in the installed wheel for bundled libraries, including FFmpeg (LGPL-2.1). Ship the applicable licenses and allow replacement of dynamically linked LGPL libraries. |
 | psutil | BSD-3-Clause | ✅ | |
 | ai-edge-litert (LiteRT, `litert` extra) | Apache-2.0 | ✅ | Pulls in flatbuffers (Apache-2.0), protobuf (BSD-3), ml-dtypes (Apache-2.0), tqdm (MPL-2.0 AND MIT). |
 | puresound-streaming (optional extra) | Apache-2.0, with NOTICE | ✅ ship the NOTICE | Installed as a uv git dependency from the public repo; not copied into this project. |

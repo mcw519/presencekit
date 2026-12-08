@@ -52,6 +52,8 @@ actually there and engaged**, uses audio only where it helps, and writes down th
 ## Quick start
 
 Requires [uv](https://docs.astral.sh/uv/) and Python ≥ 3.10.
+OpenCV 5 uses `opencv-contrib-python-headless` for the Haar fallback. macOS versions before 15 use OpenCV 4.
+If upgrading a `pip` installation to OpenCV 5, use a fresh virtual environment so only one OpenCV package provides `cv2`.
 
 ```bash
 git clone https://github.com/mcw519/presencekit.git
