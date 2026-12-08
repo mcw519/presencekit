@@ -46,6 +46,8 @@ PresenceKit 看的是**誰真的在、誰真的在互動**，只在有幫助時�
 ## 快速開始
 
 需要 [uv](https://docs.astral.sh/uv/) 和 Python ≥ 3.10。
+OpenCV 5 使用 `opencv-contrib-python-headless` 提供 Haar 備援。macOS 15 之前的版本使用 OpenCV 4。
+若透過 `pip` 升級至 OpenCV 5，請使用新的虛擬環境，確保只有一個 OpenCV 套件提供 `cv2`。
 
 ```bash
 git clone https://github.com/mcw519/presencekit.git

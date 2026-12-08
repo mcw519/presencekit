@@ -67,7 +67,15 @@ def environment_metadata() -> dict:
     """Collect an allowlist of reproducibility metadata, never environment variables."""
     root = Path(__file__).resolve().parent.parent
     versions = {}
-    for package in ("presencekit", "numpy", "onnxruntime", "puresound-streaming", "opencv-python-headless", "psutil"):
+    for package in (
+        "presencekit",
+        "numpy",
+        "onnxruntime",
+        "puresound-streaming",
+        "opencv-python-headless",
+        "opencv-contrib-python-headless",
+        "psutil",
+    ):
         try:
             versions[package] = importlib.metadata.version(package)
         except importlib.metadata.PackageNotFoundError:

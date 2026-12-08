@@ -40,7 +40,7 @@
 | uvicorn[standard]（uvloop、httptools、watchfiles、websockets、python-dotenv、PyYAML） | BSD-3-Clause（uvloop MIT/Apache-2.0；httptools、watchfiles、PyYAML MIT；websockets、python-dotenv BSD-3） | ✅ | |
 | pydantic / pydantic-core | MIT | ✅ | |
 | numpy | BSD-3-Clause（含 0BSD、MIT、Zlib、CC0 元件） | ✅ | |
-| opencv-python-headless | Apache-2.0 | ⚠️ 可以，需附授權 | wheel 內附 FFmpeg（LGPL-2.1）、OpenBLAS、libvpx、libaom、OpenSSL 等（`LICENSE-3RD-PARTY.txt`）。動態連結的 LGPL 一般可以，但散布時要附授權並允許替換。 |
+| opencv-contrib-python-headless（OpenCV 5）／opencv-python-headless（OpenCV 4） | Apache-2.0 | ⚠️ 可以，需附授權 | wheel 內附的函式庫（含 FFmpeg，LGPL-2.1）以該 wheel 的 `LICENSE-3RD-PARTY.txt` 為準。散布時應附適用的授權，並允許替換動態連結的 LGPL 函式庫。 |
 | psutil | BSD-3-Clause | ✅ | |
 | ai-edge-litert（LiteRT，`litert` extra） | Apache-2.0 | ✅ | 相依 flatbuffers（Apache-2.0）、protobuf（BSD-3）、ml-dtypes（Apache-2.0）、tqdm（MPL-2.0 AND MIT）。 |
 | puresound-streaming（選用 extra） | Apache-2.0，附 NOTICE | ✅ 需附 NOTICE | 以 uv git 相依從公開 repo 安裝，沒有複製進本專案。 |
